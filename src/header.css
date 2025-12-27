@@ -1,0 +1,129 @@
+.header {
+  display: flex;
+  flex-direction: column;
+  padding-top: 40px;
+  gap: 18px;
+}
+
+.header__title {
+  margin: auto;
+  font-weight: 500;
+  font-size: 26px;
+}
+
+.filters {
+  display: flex;
+  gap: 16px;
+  height: 38px;
+}
+
+.filters__search {
+  display: flex;
+  width: 570px;
+  padding: 8px 16px;
+  gap: 16px;
+  border: 1px solid var(--purple);
+  border-radius: 5px;
+}
+
+.filters__input {
+  width: 505px;
+  height: 16px;
+  margin: auto;
+  border: none;
+  background-color: var(--white);
+  color: var(--purple);
+}
+
+.filters__input::placeholder {
+  font-size: 16px;
+  color: #c3c1e5;
+}
+
+.filters__input:focus {
+  outline: none;
+}
+
+.filters__select {
+  position: relative;
+  display: inline-block;
+  font-family: "Kanit", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.filters__select-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 110px;
+  height: 38px;
+  padding: 10px;
+  background-color: var(--purple);
+  border-radius: 5px;
+}
+
+.filters__select-title:hover,
+.filters__select-title:hover .filters__select-btn {
+  background-color: var(--dark-purple);
+}
+
+.filters__select-btn {
+  background-color: var(--purple);
+  color: var(--white);
+  border: none;
+}
+
+.filters__select-img {
+  width: 6px;
+  height: 3px;
+}
+
+.filters__dropdown {
+  padding: 6px 0;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background-color: var(--white);
+  border: 1px solid var(--purple);
+  border-radius: 8px;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s ease;
+}
+
+.filters__select.open .filters__dropdown {
+  opacity: 1;
+  visibility: visible;
+}
+
+.filters__select.open .filters__select-btn,
+.filters__select.open .filters__select-title {
+  background-color: var(--dark-purple);
+}
+
+.dropdown__item {
+  display: block;
+  padding: 10px 16px;
+  color: var(--purple);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.dropdown__item:hover {
+  background-color: #cfccf5;
+}
+
+.filters__switch {
+  width: 38px;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--purple);
+  transition: background-color 0.3s ease;
+}
+
+.filters__switch:hover {
+  background-color: var(--dark-purple);
+}
