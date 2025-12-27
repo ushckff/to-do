@@ -1,0 +1,33 @@
+@import "header.css";
+@import "main.css";
+@import "modal.css";
+
+:root {
+  --purple: #6c63ff;
+  --dark-purple: #534cc2;
+  --black: #252525;
+  --white: #f7f7f7;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style-type: none;
+}
+
+html {
+  background-color: var(--white);
+  font-family: "Kanit", sans-serif;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 750px;
+  margin: 0 auto;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="/src/index.js" defer></script>
+    <title>ToDo List</title>
+  </head>
+  <body>
+    <div class="content">
+      <header class="header">
+        <h1 class="header__title">TODO LIST</h1>
+        <section class="filters">
+          <form action="" class="filters__search">
+            <input
+              id="filters__search"
+              type="text"
+              placeholder="Search note..."
+              class="filters__input"
+              autocomplete="off"
+            />
+            <img
+              src="/assets/search.svg"
+              alt="поиск"
+              class="filters__search-icon"
+            />
+          </form>
+          <div class="filters__select">
+            <div class="filters__select-title">
+              <button class="filters__select-btn">ALL</button>
+              <img
+                src="./assets/chevron.svg"
+                alt=""
+                class="filters__select-img"
+              />
+            </div>
+            <ul class="filters__dropdown dropdown">
+              <li class="dropdown__item" value="all">ALL</li>
+              <li class="dropdown__item" value="completed">Complete</li>
+              <li class="dropdown__item" value="incompleted">Incomplete</li>
+            </ul>
+          </div>
+          <button class="filters__switch">
+            <img
+              src="/assets/theme.svg"
+              alt="изменение темы"
+              class="filters__switch-icon"
+            />
+          </button>
+        </section>
+      </header>
+
+      <main class="main">
+        <ul class="notes"></ul>
+        <div class="notes__btns">
+          <button class="notes__add">
+            <img
+              src="/assets/plus.svg"
+              alt="добавить задачу"
+              class="add__icon"
+            />
+          </button>
+          <button class="notes__delete">Delete ALL</button>
+        </div>
+
+        <div class="popup">
+          <div class="popup__content">
+            <h2 class="popup__title">NEW NOTE</h2>
+            <form action="" id="add-note-form" class="popup__form">
+              <input
+                id="add-note-input"
+                type="text"
+                class="popup__input"
+                placeholder="Input your note..."
+                autocomplete="off"
+              />
+            </form>
+            <div class="popup__btns">
+              <button class="popup__btn-cancel">CANCEL</button>
+              <button class="popup__btn-apply">APPLY</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
